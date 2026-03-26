@@ -1,36 +1,40 @@
 # Hi, I'm Juan Gabriel Vargas Aliaga 👋
 ## IoT & Full-Stack Developer | Systems Engineer
 
-I am a professional with a background in **Industrial Electronics** and **Systems Engineering**. My primary focus is bridging the gap between hardware and software to create functional, scalable, and efficient **Internet of Things (IoT)** solutions.
-
-Currently, I am developing my first complete IoT ecosystem, integrating physical device control with modern cloud infrastructures.
+I bridge the gap between hardware and software by building integrated systems from scratch. With a dual background in **Industrial Electronics** and **Systems Engineering**, I focus on creating scalable solutions that connect physical devices with modern cloud infrastructures.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**IoT & Hardware:**
-* **Microcontrollers:** ESP32, Sensor & Actuator Architecture.
-* **Development Environments:** PlatformIO, Arduino IDE.
-* **Protocols:** MQTT (HiveMQ), HTTP/REST.
+**IoT & Cloud Integration:**
+* **Microcontrollers:** ESP32, Sensor & Actuator Architectures.
+* **Connectivity:** MQTT (HiveMQ/Aedes), HTTP/REST, Serial/HMI.
+* **Cloud & Databases:** Firebase (Firestore / RTDB), SQL Server, MySQL.
 
-**Software & Cloud:**
-* **Languages & Environments:** JavaScript (Node.js), PHP, C++.
-* **Frontend:** React, Vite, HTML5, CSS3, SASS.
-* **Databases:** Firebase (Firestore / RTDB), SQL Server, MySQL.
+**Software Development:**
+* **Languages:** JavaScript (Node.js), C++, C# (WPF).
+* **Frontend:** React, Vite, HTML5, XAML, CSS3, SASS.
 
 ---
 
-### 🚀 Featured Project: Smart Pet Feeder (GVA System)
-This project showcases my ability to integrate multiple technological layers:
-1. **Device Layer:** C++/C Firmware (ESP32) for load cell management and motor control.
-2. **Communication Layer:** Node.js Bridge to connect MQTT data streams to Firebase.
-3. **User Layer:** Interactive Web Interface developed in React for real-time monitoring.
+### 🚀 Featured Projects
+
+#### **Smart Pet Feeder (GVA System)** 
+* **Hardware:** C++ firmware for ESP32 with precise motor and load cell control.
+* **Architecture:** Node.js middleware acting as an MQTT-to-Firebase bridge to reduce latency.
+* **Interface:** Real-time monitoring dashboard built with React.
+
+#### **GVA Game Launcher (Windows Desktop)** A cloud-integrated manager for local and legacy game libraries.
+* **Core:** Developed with **C# and WPF**, focusing on local file system management and process automation.
+* **Cloud Infrastructure:** Integrated **Supabase** for secure database management and cloud-save storage.
+* **Security:** Implemented **Google OAuth** for seamless user authentication and personalized data access.
+* **Current State:** **Stable MVP** - Successfully synchronizing local save files with remote PostgreSQL buckets.
 
 ---
 
 ### 🎓 Education & Vision
-* **Systems Engineering & Industrial Electronics:** My dual background allows me to understand everything from circuit design to web application deployment.
+* **Systems Engineering & Industrial Electronics:**
 * **Interests:** I am passionate about automation and solving real-world problems through connected hardware.
 * **Availability:** I am seeking my first professional opportunity in **Remote Work** environments where I can contribute my technical knowledge and continue growing.
 
